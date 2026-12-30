@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-labelledby="t d"><title id="t">Mini SOC</title><desc id="d">Alertas por severidade a partir de logs sintéticos</desc>
+<rect width="800" height="450" fill="#17131F"/>
+<text x="60" y="70" fill="#FFFFFF" font-size="34" font-weight="700">Mini SOC — alertas</text>
+<text x="60" y="102" fill="#A79FC0" font-size="19">337 eventos sintéticos analisados · 3 alertas</text>
+<text x="60" y="148" fill="#E7E2F2" font-size="24">alta</text><rect x="190" y="120" width="380" height="38" rx="8" fill="#DC2626"/><text x="585" y="148" fill="#E7E2F2" font-size="24">2</text><text x="60" y="218" fill="#E7E2F2" font-size="24">média</text><rect x="190" y="190" width="220" height="38" rx="8" fill="#F97316"/><text x="425" y="218" fill="#E7E2F2" font-size="24">1</text><text x="60" y="288" fill="#E7E2F2" font-size="24">baixa</text><rect x="190" y="260" width="60" height="38" rx="8" fill="#2563EB"/><text x="265" y="288" fill="#E7E2F2" font-size="24">0</text>
+<text x="60" y="415" fill="#A79FC0" font-size="17">brute force · phishing · port scan — MITRE ATT&amp;CK</text>
+<text x="735" y="432" fill="#5E5575" font-size="13">oguro</text></svg>

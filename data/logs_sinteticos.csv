@@ -1,0 +1,338 @@
+ts,source,kind,src_ip,user,host,detail
+2026-12-30T02:00:38Z,auth,logon_success,192.0.2.41,carla.melo,WS-CARLA,4624 logon ok
+2026-12-30T02:01:24Z,dns,dns_query,192.0.2.60,carla.melo,WS-CARLA,intranet.exemplo.invalid
+2026-12-30T02:10:37Z,http,http_request,192.0.2.24,elisa.prado,WS-ELISA,GET /painel 200
+2026-12-30T02:14:24Z,http,http_request,192.0.2.52,carla.melo,WS-CARLA,GET /painel 200
+2026-12-30T02:23:03Z,http,http_request,192.0.2.28,elisa.prado,WS-ELISA,GET /painel 200
+2026-12-30T02:23:15Z,auth,logon_success,192.0.2.49,diego.rocha,WS-DIEGO,4624 logon ok
+2026-12-30T02:29:15Z,auth,logon_success,192.0.2.15,elisa.prado,WS-ELISA,4624 logon ok
+2026-12-30T02:29:37Z,http,http_request,192.0.2.13,elisa.prado,WS-ELISA,GET /painel 200
+2026-12-30T02:30:00Z,auth,logon_failed,203.0.113.45,ana.costa,SRV-ARQUIVOS,4625 logon falhou (rede)
+2026-12-30T02:30:14Z,dns,dns_query,192.0.2.12,ana.costa,WS-ANA,intranet.exemplo.invalid
+2026-12-30T02:30:14Z,auth,logon_failed,203.0.113.45,bruno.lima,SRV-ARQUIVOS,4625 logon falhou (rede)
+2026-12-30T02:30:28Z,auth,logon_failed,203.0.113.45,carla.melo,SRV-ARQUIVOS,4625 logon falhou (rede)
+2026-12-30T02:30:42Z,auth,logon_failed,203.0.113.45,diego.rocha,SRV-ARQUIVOS,4625 logon falhou (rede)
+2026-12-30T02:30:56Z,auth,logon_failed,203.0.113.45,elisa.prado,SRV-ARQUIVOS,4625 logon falhou (rede)
+2026-12-30T02:31:10Z,auth,logon_failed,203.0.113.45,svc_backup,SRV-ARQUIVOS,4625 logon falhou (rede)
+2026-12-30T02:31:24Z,auth,logon_failed,203.0.113.45,ana.costa,SRV-ARQUIVOS,4625 logon falhou (rede)
+2026-12-30T02:31:38Z,auth,logon_failed,203.0.113.45,bruno.lima,SRV-ARQUIVOS,4625 logon falhou (rede)
+2026-12-30T02:31:52Z,auth,logon_failed,203.0.113.45,carla.melo,SRV-ARQUIVOS,4625 logon falhou (rede)
+2026-12-30T02:32:06Z,auth,logon_failed,203.0.113.45,diego.rocha,SRV-ARQUIVOS,4625 logon falhou (rede)
+2026-12-30T02:32:20Z,auth,logon_failed,203.0.113.45,elisa.prado,SRV-ARQUIVOS,4625 logon falhou (rede)
+2026-12-30T02:32:26Z,http,http_request,192.0.2.31,diego.rocha,WS-DIEGO,GET /painel 200
+2026-12-30T02:32:34Z,auth,logon_failed,203.0.113.45,svc_backup,SRV-ARQUIVOS,4625 logon falhou (rede)
+2026-12-30T02:32:48Z,auth,logon_failed,203.0.113.45,ana.costa,SRV-ARQUIVOS,4625 logon falhou (rede)
+2026-12-30T02:33:02Z,auth,logon_failed,203.0.113.45,bruno.lima,SRV-ARQUIVOS,4625 logon falhou (rede)
+2026-12-30T02:33:16Z,auth,logon_failed,203.0.113.45,carla.melo,SRV-ARQUIVOS,4625 logon falhou (rede)
+2026-12-30T02:33:30Z,auth,logon_failed,203.0.113.45,diego.rocha,SRV-ARQUIVOS,4625 logon falhou (rede)
+2026-12-30T02:33:44Z,auth,logon_failed,203.0.113.45,elisa.prado,SRV-ARQUIVOS,4625 logon falhou (rede)
+2026-12-30T02:33:58Z,auth,logon_failed,203.0.113.45,svc_backup,SRV-ARQUIVOS,4625 logon falhou (rede)
+2026-12-30T02:34:12Z,auth,logon_failed,203.0.113.45,ana.costa,SRV-ARQUIVOS,4625 logon falhou (rede)
+2026-12-30T02:34:26Z,auth,logon_failed,203.0.113.45,bruno.lima,SRV-ARQUIVOS,4625 logon falhou (rede)
+2026-12-30T02:34:40Z,auth,logon_failed,203.0.113.45,carla.melo,SRV-ARQUIVOS,4625 logon falhou (rede)
+2026-12-30T02:34:43Z,auth,logon_success,192.0.2.35,bruno.lima,WS-BRUNO,4624 logon ok
+2026-12-30T02:34:54Z,auth,logon_failed,203.0.113.45,diego.rocha,SRV-ARQUIVOS,4625 logon falhou (rede)
+2026-12-30T02:35:08Z,auth,logon_failed,203.0.113.45,elisa.prado,SRV-ARQUIVOS,4625 logon falhou (rede)
+2026-12-30T02:35:22Z,auth,logon_failed,203.0.113.45,svc_backup,SRV-ARQUIVOS,4625 logon falhou (rede)
+2026-12-30T02:35:32Z,dns,dns_query,192.0.2.10,carla.melo,WS-CARLA,intranet.exemplo.invalid
+2026-12-30T02:35:36Z,auth,logon_failed,203.0.113.45,ana.costa,SRV-ARQUIVOS,4625 logon falhou (rede)
+2026-12-30T02:35:42Z,dns,dns_query,192.0.2.49,carla.melo,WS-CARLA,intranet.exemplo.invalid
+2026-12-30T02:35:49Z,http,http_request,192.0.2.32,carla.melo,WS-CARLA,GET /painel 200
+2026-12-30T02:35:50Z,auth,logon_failed,203.0.113.45,bruno.lima,SRV-ARQUIVOS,4625 logon falhou (rede)
+2026-12-30T02:35:56Z,dns,dns_query,192.0.2.33,bruno.lima,WS-BRUNO,intranet.exemplo.invalid
+2026-12-30T02:36:03Z,dns,dns_query,192.0.2.60,bruno.lima,WS-BRUNO,intranet.exemplo.invalid
+2026-12-30T02:36:04Z,auth,logon_failed,203.0.113.45,carla.melo,SRV-ARQUIVOS,4625 logon falhou (rede)
+2026-12-30T02:36:18Z,auth,logon_failed,203.0.113.45,diego.rocha,SRV-ARQUIVOS,4625 logon falhou (rede)
+2026-12-30T02:36:32Z,http,http_request,192.0.2.27,bruno.lima,WS-BRUNO,GET /painel 200
+2026-12-30T02:36:32Z,auth,logon_failed,203.0.113.45,elisa.prado,SRV-ARQUIVOS,4625 logon falhou (rede)
+2026-12-30T02:36:43Z,http,http_request,192.0.2.26,bruno.lima,WS-BRUNO,GET /painel 200
+2026-12-30T02:36:46Z,auth,logon_failed,203.0.113.45,svc_backup,SRV-ARQUIVOS,4625 logon falhou (rede)
+2026-12-30T02:37:00Z,auth,logon_failed,203.0.113.45,ana.costa,SRV-ARQUIVOS,4625 logon falhou (rede)
+2026-12-30T02:37:14Z,auth,logon_failed,203.0.113.45,bruno.lima,SRV-ARQUIVOS,4625 logon falhou (rede)
+2026-12-30T02:37:28Z,auth,logon_failed,203.0.113.45,carla.melo,SRV-ARQUIVOS,4625 logon falhou (rede)
+2026-12-30T02:37:36Z,auth,logon_success,192.0.2.19,ana.costa,WS-ANA,4624 logon ok
+2026-12-30T02:37:42Z,auth,logon_failed,203.0.113.45,diego.rocha,SRV-ARQUIVOS,4625 logon falhou (rede)
+2026-12-30T02:37:56Z,auth,logon_failed,203.0.113.45,elisa.prado,SRV-ARQUIVOS,4625 logon falhou (rede)
+2026-12-30T02:38:10Z,auth,logon_failed,203.0.113.45,svc_backup,SRV-ARQUIVOS,4625 logon falhou (rede)
+2026-12-30T02:38:24Z,auth,logon_failed,203.0.113.45,ana.costa,SRV-ARQUIVOS,4625 logon falhou (rede)
+2026-12-30T02:38:38Z,auth,logon_failed,203.0.113.45,bruno.lima,SRV-ARQUIVOS,4625 logon falhou (rede)
+2026-12-30T02:38:52Z,auth,logon_failed,203.0.113.45,carla.melo,SRV-ARQUIVOS,4625 logon falhou (rede)
+2026-12-30T02:39:06Z,auth,logon_failed,203.0.113.45,diego.rocha,SRV-ARQUIVOS,4625 logon falhou (rede)
+2026-12-30T02:39:20Z,auth,logon_failed,203.0.113.45,elisa.prado,SRV-ARQUIVOS,4625 logon falhou (rede)
+2026-12-30T02:39:34Z,auth,logon_failed,203.0.113.45,svc_backup,SRV-ARQUIVOS,4625 logon falhou (rede)
+2026-12-30T02:41:00Z,auth,logon_success,203.0.113.45,svc_backup,SRV-ARQUIVOS,4624 logon ok tipo 3
+2026-12-30T02:41:38Z,http,http_request,192.0.2.37,ana.costa,WS-ANA,GET /painel 200
+2026-12-30T02:44:00Z,auth,group_change,203.0.113.45,svc_backup,SRV-ARQUIVOS,4732 usuário adicionado a grupo
+2026-12-30T02:45:20Z,auth,logon_success,192.0.2.30,carla.melo,WS-CARLA,4624 logon ok
+2026-12-30T02:47:18Z,http,http_request,192.0.2.35,bruno.lima,WS-BRUNO,GET /painel 200
+2026-12-30T02:51:24Z,http,http_request,192.0.2.39,carla.melo,WS-CARLA,GET /painel 200
+2026-12-30T02:53:54Z,dns,dns_query,192.0.2.31,bruno.lima,WS-BRUNO,intranet.exemplo.invalid
+2026-12-30T02:55:24Z,auth,logon_success,192.0.2.40,ana.costa,WS-ANA,4624 logon ok
+2026-12-30T02:57:59Z,auth,logon_success,192.0.2.29,carla.melo,WS-CARLA,4624 logon ok
+2026-12-30T02:58:43Z,dns,dns_query,192.0.2.58,elisa.prado,WS-ELISA,intranet.exemplo.invalid
+2026-12-30T02:58:52Z,dns,dns_query,192.0.2.35,ana.costa,WS-ANA,intranet.exemplo.invalid
+2026-12-30T02:59:56Z,http,http_request,192.0.2.21,carla.melo,WS-CARLA,GET /painel 200
+2026-12-30T03:00:35Z,http,http_request,192.0.2.48,diego.rocha,WS-DIEGO,GET /painel 200
+2026-12-30T03:01:15Z,dns,dns_query,192.0.2.14,bruno.lima,WS-BRUNO,intranet.exemplo.invalid
+2026-12-30T03:02:29Z,http,http_request,192.0.2.39,bruno.lima,WS-BRUNO,GET /painel 200
+2026-12-30T03:03:29Z,dns,dns_query,192.0.2.54,carla.melo,WS-CARLA,intranet.exemplo.invalid
+2026-12-30T03:04:40Z,auth,logon_success,192.0.2.16,diego.rocha,WS-DIEGO,4624 logon ok
+2026-12-30T03:05:02Z,auth,logon_success,192.0.2.33,carla.melo,WS-CARLA,4624 logon ok
+2026-12-30T03:08:16Z,http,http_request,192.0.2.16,ana.costa,WS-ANA,GET /painel 200
+2026-12-30T03:15:41Z,auth,logon_success,192.0.2.58,ana.costa,WS-ANA,4624 logon ok
+2026-12-30T03:20:00Z,http,http_request,192.0.2.38,diego.rocha,WS-DIEGO,GET /painel 200
+2026-12-30T03:20:15Z,auth,logon_success,192.0.2.45,bruno.lima,WS-BRUNO,4624 logon ok
+2026-12-30T03:20:28Z,dns,dns_query,192.0.2.55,elisa.prado,WS-ELISA,intranet.exemplo.invalid
+2026-12-30T03:21:50Z,auth,logon_success,192.0.2.48,diego.rocha,WS-DIEGO,4624 logon ok
+2026-12-30T03:22:47Z,http,http_request,192.0.2.45,diego.rocha,WS-DIEGO,GET /painel 200
+2026-12-30T03:25:26Z,auth,logon_success,192.0.2.40,diego.rocha,WS-DIEGO,4624 logon ok
+2026-12-30T03:26:42Z,http,http_request,192.0.2.28,ana.costa,WS-ANA,GET /painel 200
+2026-12-30T03:27:34Z,dns,dns_query,192.0.2.20,bruno.lima,WS-BRUNO,intranet.exemplo.invalid
+2026-12-30T03:29:39Z,dns,dns_query,192.0.2.29,elisa.prado,WS-ELISA,intranet.exemplo.invalid
+2026-12-30T03:33:17Z,auth,logon_success,192.0.2.25,diego.rocha,WS-DIEGO,4624 logon ok
+2026-12-30T03:35:00Z,auth,logon_failed,192.0.2.21,ana.costa,WS-ANA,4625 senha incorreta
+2026-12-30T03:37:00Z,auth,logon_failed,192.0.2.21,ana.costa,WS-ANA,4625 senha incorreta
+2026-12-30T03:37:34Z,dns,dns_query,192.0.2.18,diego.rocha,WS-DIEGO,intranet.exemplo.invalid
+2026-12-30T03:38:45Z,http,http_request,192.0.2.12,ana.costa,WS-ANA,GET /painel 200
+2026-12-30T03:39:18Z,auth,logon_success,192.0.2.33,bruno.lima,WS-BRUNO,4624 logon ok
+2026-12-30T03:41:04Z,http,http_request,192.0.2.54,elisa.prado,WS-ELISA,GET /painel 200
+2026-12-30T03:41:45Z,auth,logon_success,192.0.2.36,elisa.prado,WS-ELISA,4624 logon ok
+2026-12-30T03:42:52Z,dns,dns_query,192.0.2.32,diego.rocha,WS-DIEGO,intranet.exemplo.invalid
+2026-12-30T03:47:27Z,http,http_request,192.0.2.48,elisa.prado,WS-ELISA,GET /painel 200
+2026-12-30T03:47:45Z,http,http_request,192.0.2.23,carla.melo,WS-CARLA,GET /painel 200
+2026-12-30T03:48:22Z,dns,dns_query,192.0.2.31,carla.melo,WS-CARLA,intranet.exemplo.invalid
+2026-12-30T03:48:41Z,http,http_request,192.0.2.35,diego.rocha,WS-DIEGO,GET /painel 200
+2026-12-30T03:48:58Z,dns,dns_query,192.0.2.55,elisa.prado,WS-ELISA,intranet.exemplo.invalid
+2026-12-30T03:49:32Z,dns,dns_query,192.0.2.18,carla.melo,WS-CARLA,intranet.exemplo.invalid
+2026-12-30T03:49:32Z,http,http_request,192.0.2.60,diego.rocha,WS-DIEGO,GET /painel 200
+2026-12-30T03:50:48Z,auth,logon_success,192.0.2.16,carla.melo,WS-CARLA,4624 logon ok
+2026-12-30T03:52:00Z,http,http_request,192.0.2.55,ana.costa,WS-ANA,GET /painel 200
+2026-12-30T03:52:08Z,auth,logon_success,192.0.2.41,elisa.prado,WS-ELISA,4624 logon ok
+2026-12-30T03:55:51Z,auth,logon_success,192.0.2.19,bruno.lima,WS-BRUNO,4624 logon ok
+2026-12-30T03:56:49Z,auth,logon_success,192.0.2.15,carla.melo,WS-CARLA,4624 logon ok
+2026-12-30T03:57:43Z,auth,logon_success,192.0.2.47,elisa.prado,WS-ELISA,4624 logon ok
+2026-12-30T03:59:32Z,http,http_request,192.0.2.11,elisa.prado,WS-ELISA,GET /painel 200
+2026-12-30T04:02:08Z,auth,logon_success,192.0.2.52,diego.rocha,WS-DIEGO,4624 logon ok
+2026-12-30T04:02:17Z,http,http_request,192.0.2.14,diego.rocha,WS-DIEGO,GET /painel 200
+2026-12-30T04:04:06Z,http,http_request,192.0.2.53,carla.melo,WS-CARLA,GET /painel 200
+2026-12-30T04:04:19Z,dns,dns_query,192.0.2.33,elisa.prado,WS-ELISA,intranet.exemplo.invalid
+2026-12-30T04:05:14Z,auth,logon_success,192.0.2.57,bruno.lima,WS-BRUNO,4624 logon ok
+2026-12-30T04:06:12Z,auth,logon_success,192.0.2.49,ana.costa,WS-ANA,4624 logon ok
+2026-12-30T04:08:35Z,http,http_request,192.0.2.53,ana.costa,WS-ANA,GET /painel 200
+2026-12-30T04:08:57Z,http,http_request,192.0.2.15,ana.costa,WS-ANA,GET /painel 200
+2026-12-30T04:09:53Z,auth,logon_success,192.0.2.40,ana.costa,WS-ANA,4624 logon ok
+2026-12-30T04:10:02Z,http,http_request,192.0.2.10,diego.rocha,WS-DIEGO,GET /painel 200
+2026-12-30T04:13:24Z,dns,dns_query,192.0.2.23,carla.melo,WS-CARLA,intranet.exemplo.invalid
+2026-12-30T04:15:02Z,dns,dns_query,192.0.2.48,ana.costa,WS-ANA,intranet.exemplo.invalid
+2026-12-30T04:15:51Z,dns,dns_query,192.0.2.56,ana.costa,WS-ANA,intranet.exemplo.invalid
+2026-12-30T04:18:19Z,auth,logon_success,192.0.2.24,carla.melo,WS-CARLA,4624 logon ok
+2026-12-30T04:19:32Z,dns,dns_query,192.0.2.41,elisa.prado,WS-ELISA,intranet.exemplo.invalid
+2026-12-30T04:22:56Z,dns,dns_query,192.0.2.25,diego.rocha,WS-DIEGO,intranet.exemplo.invalid
+2026-12-30T04:26:15Z,dns,dns_query,192.0.2.31,carla.melo,WS-CARLA,intranet.exemplo.invalid
+2026-12-30T04:26:27Z,http,http_request,192.0.2.52,elisa.prado,WS-ELISA,GET /painel 200
+2026-12-30T04:27:45Z,dns,dns_query,192.0.2.54,carla.melo,WS-CARLA,intranet.exemplo.invalid
+2026-12-30T04:30:00Z,email,email_received,198.51.100.77,ana.costa,WS-ANA,remetente suporte@banco-seguro.exemplo.invalid SPF=fail DKIM=fail DMARC=fail
+2026-12-30T04:30:53Z,http,http_request,192.0.2.33,elisa.prado,WS-ELISA,GET /painel 200
+2026-12-30T04:33:00Z,email,email_click,198.51.100.77,ana.costa,WS-ANA,clique em login-banco.exemplo.invalid/validar
+2026-12-30T04:34:00Z,dns,dns_query,192.0.2.18,elisa.prado,WS-ELISA,intranet.exemplo.invalid
+2026-12-30T04:34:00Z,http,http_request,198.51.100.77,ana.costa,WS-ANA,POST /validar 200 (credencial enviada)
+2026-12-30T04:39:06Z,dns,dns_query,192.0.2.11,elisa.prado,WS-ELISA,intranet.exemplo.invalid
+2026-12-30T04:40:03Z,dns,dns_query,192.0.2.47,ana.costa,WS-ANA,intranet.exemplo.invalid
+2026-12-30T04:44:29Z,http,http_request,192.0.2.38,diego.rocha,WS-DIEGO,GET /painel 200
+2026-12-30T04:45:38Z,auth,logon_success,192.0.2.11,carla.melo,WS-CARLA,4624 logon ok
+2026-12-30T04:46:53Z,auth,logon_success,192.0.2.24,ana.costa,WS-ANA,4624 logon ok
+2026-12-30T04:47:21Z,dns,dns_query,192.0.2.27,diego.rocha,WS-DIEGO,intranet.exemplo.invalid
+2026-12-30T04:50:49Z,dns,dns_query,192.0.2.50,bruno.lima,WS-BRUNO,intranet.exemplo.invalid
+2026-12-30T04:53:51Z,auth,logon_success,192.0.2.25,ana.costa,WS-ANA,4624 logon ok
+2026-12-30T04:54:11Z,dns,dns_query,192.0.2.26,ana.costa,WS-ANA,intranet.exemplo.invalid
+2026-12-30T04:56:46Z,http,http_request,192.0.2.37,carla.melo,WS-CARLA,GET /painel 200
+2026-12-30T04:57:34Z,dns,dns_query,192.0.2.52,diego.rocha,WS-DIEGO,intranet.exemplo.invalid
+2026-12-30T04:58:26Z,http,http_request,192.0.2.30,carla.melo,WS-CARLA,GET /painel 200
+2026-12-30T05:00:19Z,http,http_request,192.0.2.36,diego.rocha,WS-DIEGO,GET /painel 200
+2026-12-30T05:01:49Z,http,http_request,192.0.2.36,elisa.prado,WS-ELISA,GET /painel 200
+2026-12-30T05:03:13Z,auth,logon_success,192.0.2.52,bruno.lima,WS-BRUNO,4624 logon ok
+2026-12-30T05:06:10Z,auth,logon_success,192.0.2.32,carla.melo,WS-CARLA,4624 logon ok
+2026-12-30T05:09:37Z,dns,dns_query,192.0.2.19,elisa.prado,WS-ELISA,intranet.exemplo.invalid
+2026-12-30T05:11:48Z,http,http_request,192.0.2.44,bruno.lima,WS-BRUNO,GET /painel 200
+2026-12-30T05:14:06Z,http,http_request,192.0.2.32,carla.melo,WS-CARLA,GET /painel 200
+2026-12-30T05:14:17Z,http,http_request,192.0.2.24,elisa.prado,WS-ELISA,GET /painel 200
+2026-12-30T05:14:28Z,http,http_request,192.0.2.29,diego.rocha,WS-DIEGO,GET /painel 200
+2026-12-30T05:16:44Z,auth,logon_success,192.0.2.55,bruno.lima,WS-BRUNO,4624 logon ok
+2026-12-30T05:17:24Z,http,http_request,192.0.2.39,elisa.prado,WS-ELISA,GET /painel 200
+2026-12-30T05:19:57Z,auth,logon_success,192.0.2.54,elisa.prado,WS-ELISA,4624 logon ok
+2026-12-30T05:22:08Z,dns,dns_query,192.0.2.39,carla.melo,WS-CARLA,intranet.exemplo.invalid
+2026-12-30T05:25:57Z,dns,dns_query,192.0.2.20,ana.costa,WS-ANA,intranet.exemplo.invalid
+2026-12-30T05:28:31Z,auth,logon_success,192.0.2.58,elisa.prado,WS-ELISA,4624 logon ok
+2026-12-30T05:31:01Z,dns,dns_query,192.0.2.57,bruno.lima,WS-BRUNO,intranet.exemplo.invalid
+2026-12-30T05:35:42Z,http,http_request,192.0.2.53,diego.rocha,WS-DIEGO,GET /painel 200
+2026-12-30T05:36:02Z,auth,logon_success,192.0.2.15,ana.costa,WS-ANA,4624 logon ok
+2026-12-30T05:36:13Z,http,http_request,192.0.2.58,elisa.prado,WS-ELISA,GET /painel 200
+2026-12-30T05:36:53Z,auth,logon_success,192.0.2.12,carla.melo,WS-CARLA,4624 logon ok
+2026-12-30T05:38:35Z,auth,logon_success,192.0.2.17,ana.costa,WS-ANA,4624 logon ok
+2026-12-30T05:39:08Z,auth,logon_success,192.0.2.21,diego.rocha,WS-DIEGO,4624 logon ok
+2026-12-30T05:39:19Z,auth,logon_success,192.0.2.49,elisa.prado,WS-ELISA,4624 logon ok
+2026-12-30T05:42:10Z,http,http_request,192.0.2.10,diego.rocha,WS-DIEGO,GET /painel 200
+2026-12-30T05:43:40Z,dns,dns_query,192.0.2.15,diego.rocha,WS-DIEGO,intranet.exemplo.invalid
+2026-12-30T05:46:51Z,auth,logon_success,192.0.2.16,elisa.prado,WS-ELISA,4624 logon ok
+2026-12-30T05:48:57Z,dns,dns_query,192.0.2.57,bruno.lima,WS-BRUNO,intranet.exemplo.invalid
+2026-12-30T05:49:37Z,auth,logon_success,192.0.2.10,carla.melo,WS-CARLA,4624 logon ok
+2026-12-30T05:50:16Z,dns,dns_query,192.0.2.50,bruno.lima,WS-BRUNO,intranet.exemplo.invalid
+2026-12-30T05:53:26Z,http,http_request,192.0.2.22,elisa.prado,WS-ELISA,GET /painel 200
+2026-12-30T05:54:09Z,auth,logon_success,192.0.2.18,carla.melo,WS-CARLA,4624 logon ok
+2026-12-30T05:55:45Z,auth,logon_success,192.0.2.37,bruno.lima,WS-BRUNO,4624 logon ok
+2026-12-30T05:58:26Z,dns,dns_query,192.0.2.23,ana.costa,WS-ANA,intranet.exemplo.invalid
+2026-12-30T05:59:55Z,http,http_request,192.0.2.53,ana.costa,WS-ANA,GET /painel 200
+2026-12-30T06:08:13Z,http,http_request,192.0.2.18,elisa.prado,WS-ELISA,GET /painel 200
+2026-12-30T06:09:09Z,auth,logon_success,192.0.2.28,bruno.lima,WS-BRUNO,4624 logon ok
+2026-12-30T06:09:14Z,dns,dns_query,192.0.2.37,carla.melo,WS-CARLA,intranet.exemplo.invalid
+2026-12-30T06:10:06Z,http,http_request,192.0.2.33,diego.rocha,WS-DIEGO,GET /painel 200
+2026-12-30T06:13:54Z,dns,dns_query,192.0.2.21,carla.melo,WS-CARLA,intranet.exemplo.invalid
+2026-12-30T06:17:58Z,auth,logon_success,192.0.2.20,elisa.prado,WS-ELISA,4624 logon ok
+2026-12-30T06:19:19Z,dns,dns_query,192.0.2.30,diego.rocha,WS-DIEGO,intranet.exemplo.invalid
+2026-12-30T06:19:58Z,dns,dns_query,192.0.2.50,ana.costa,WS-ANA,intranet.exemplo.invalid
+2026-12-30T06:20:00Z,firewall,port_probe,198.51.100.23,,FW-BORDA,deny tcp/21
+2026-12-30T06:20:05Z,http,http_request,192.0.2.14,bruno.lima,WS-BRUNO,GET /painel 200
+2026-12-30T06:20:06Z,firewall,port_probe,198.51.100.23,,FW-BORDA,deny tcp/22
+2026-12-30T06:20:12Z,firewall,port_probe,198.51.100.23,,FW-BORDA,deny tcp/23
+2026-12-30T06:20:18Z,firewall,port_probe,198.51.100.23,,FW-BORDA,deny tcp/25
+2026-12-30T06:20:24Z,firewall,port_probe,198.51.100.23,,FW-BORDA,deny tcp/53
+2026-12-30T06:20:25Z,auth,logon_success,192.0.2.31,elisa.prado,WS-ELISA,4624 logon ok
+2026-12-30T06:20:30Z,firewall,port_probe,198.51.100.23,,FW-BORDA,deny tcp/80
+2026-12-30T06:20:36Z,firewall,port_probe,198.51.100.23,,FW-BORDA,deny tcp/110
+2026-12-30T06:20:42Z,firewall,port_probe,198.51.100.23,,FW-BORDA,deny tcp/135
+2026-12-30T06:20:48Z,firewall,port_probe,198.51.100.23,,FW-BORDA,deny tcp/139
+2026-12-30T06:20:54Z,firewall,port_probe,198.51.100.23,,FW-BORDA,deny tcp/143
+2026-12-30T06:21:00Z,firewall,port_probe,198.51.100.23,,FW-BORDA,deny tcp/443
+2026-12-30T06:21:06Z,firewall,port_probe,198.51.100.23,,FW-BORDA,deny tcp/445
+2026-12-30T06:21:07Z,auth,logon_success,192.0.2.46,diego.rocha,WS-DIEGO,4624 logon ok
+2026-12-30T06:21:12Z,firewall,port_probe,198.51.100.23,,FW-BORDA,deny tcp/993
+2026-12-30T06:21:18Z,firewall,port_probe,198.51.100.23,,FW-BORDA,deny tcp/1433
+2026-12-30T06:21:24Z,firewall,port_probe,198.51.100.23,,FW-BORDA,deny tcp/1521
+2026-12-30T06:21:30Z,firewall,port_probe,198.51.100.23,,FW-BORDA,deny tcp/3306
+2026-12-30T06:21:36Z,firewall,port_probe,198.51.100.23,,FW-BORDA,deny tcp/3389
+2026-12-30T06:21:42Z,firewall,port_probe,198.51.100.23,,FW-BORDA,deny tcp/5432
+2026-12-30T06:21:48Z,firewall,port_probe,198.51.100.23,,FW-BORDA,deny tcp/5900
+2026-12-30T06:21:54Z,firewall,port_probe,198.51.100.23,,FW-BORDA,deny tcp/6379
+2026-12-30T06:22:00Z,firewall,port_probe,198.51.100.23,,FW-BORDA,deny tcp/8080
+2026-12-30T06:22:06Z,firewall,port_probe,198.51.100.23,,FW-BORDA,deny tcp/8443
+2026-12-30T06:22:12Z,firewall,port_probe,198.51.100.23,,FW-BORDA,deny tcp/27017
+2026-12-30T06:22:18Z,firewall,port_probe,198.51.100.23,,FW-BORDA,deny tcp/9200
+2026-12-30T06:22:24Z,firewall,port_probe,198.51.100.23,,FW-BORDA,deny tcp/21
+2026-12-30T06:22:30Z,firewall,port_probe,198.51.100.23,,FW-BORDA,deny tcp/22
+2026-12-30T06:22:36Z,firewall,port_probe,198.51.100.23,,FW-BORDA,deny tcp/23
+2026-12-30T06:22:42Z,firewall,port_probe,198.51.100.23,,FW-BORDA,deny tcp/25
+2026-12-30T06:22:48Z,firewall,port_probe,198.51.100.23,,FW-BORDA,deny tcp/53
+2026-12-30T06:22:54Z,firewall,port_probe,198.51.100.23,,FW-BORDA,deny tcp/80
+2026-12-30T06:23:00Z,firewall,port_probe,198.51.100.23,,FW-BORDA,deny tcp/110
+2026-12-30T06:23:06Z,firewall,port_probe,198.51.100.23,,FW-BORDA,deny tcp/135
+2026-12-30T06:23:12Z,firewall,port_probe,198.51.100.23,,FW-BORDA,deny tcp/139
+2026-12-30T06:23:18Z,firewall,port_probe,198.51.100.23,,FW-BORDA,deny tcp/143
+2026-12-30T06:23:24Z,firewall,port_probe,198.51.100.23,,FW-BORDA,deny tcp/443
+2026-12-30T06:23:30Z,firewall,port_probe,198.51.100.23,,FW-BORDA,deny tcp/445
+2026-12-30T06:23:36Z,firewall,port_probe,198.51.100.23,,FW-BORDA,deny tcp/993
+2026-12-30T06:23:42Z,firewall,port_probe,198.51.100.23,,FW-BORDA,deny tcp/1433
+2026-12-30T06:23:48Z,firewall,port_probe,198.51.100.23,,FW-BORDA,deny tcp/1521
+2026-12-30T06:23:54Z,firewall,port_probe,198.51.100.23,,FW-BORDA,deny tcp/3306
+2026-12-30T06:24:00Z,firewall,port_probe,198.51.100.23,,FW-BORDA,deny tcp/3389
+2026-12-30T06:24:06Z,firewall,port_probe,198.51.100.23,,FW-BORDA,deny tcp/5432
+2026-12-30T06:24:12Z,http,http_request,192.0.2.25,ana.costa,WS-ANA,GET /painel 200
+2026-12-30T06:24:12Z,firewall,port_probe,198.51.100.23,,FW-BORDA,deny tcp/5900
+2026-12-30T06:24:18Z,firewall,port_probe,198.51.100.23,,FW-BORDA,deny tcp/6379
+2026-12-30T06:24:24Z,firewall,port_probe,198.51.100.23,,FW-BORDA,deny tcp/8080
+2026-12-30T06:24:30Z,firewall,port_probe,198.51.100.23,,FW-BORDA,deny tcp/8443
+2026-12-30T06:24:36Z,firewall,port_probe,198.51.100.23,,FW-BORDA,deny tcp/27017
+2026-12-30T06:24:42Z,firewall,port_probe,198.51.100.23,,FW-BORDA,deny tcp/9200
+2026-12-30T06:25:23Z,dns,dns_query,192.0.2.58,elisa.prado,WS-ELISA,intranet.exemplo.invalid
+2026-12-30T06:25:29Z,auth,logon_success,192.0.2.45,ana.costa,WS-ANA,4624 logon ok
+2026-12-30T06:31:35Z,dns,dns_query,192.0.2.30,elisa.prado,WS-ELISA,intranet.exemplo.invalid
+2026-12-30T06:34:07Z,http,http_request,192.0.2.15,diego.rocha,WS-DIEGO,GET /painel 200
+2026-12-30T06:34:48Z,auth,logon_success,192.0.2.22,bruno.lima,WS-BRUNO,4624 logon ok
+2026-12-30T06:36:05Z,auth,logon_success,192.0.2.19,bruno.lima,WS-BRUNO,4624 logon ok
+2026-12-30T06:37:29Z,auth,logon_success,192.0.2.13,diego.rocha,WS-DIEGO,4624 logon ok
+2026-12-30T06:38:14Z,auth,logon_success,192.0.2.27,bruno.lima,WS-BRUNO,4624 logon ok
+2026-12-30T06:40:53Z,dns,dns_query,192.0.2.29,ana.costa,WS-ANA,intranet.exemplo.invalid
+2026-12-30T06:41:08Z,http,http_request,192.0.2.38,carla.melo,WS-CARLA,GET /painel 200
+2026-12-30T06:41:10Z,http,http_request,192.0.2.43,carla.melo,WS-CARLA,GET /painel 200
+2026-12-30T06:41:21Z,dns,dns_query,192.0.2.54,carla.melo,WS-CARLA,intranet.exemplo.invalid
+2026-12-30T06:43:09Z,http,http_request,192.0.2.28,carla.melo,WS-CARLA,GET /painel 200
+2026-12-30T06:43:33Z,http,http_request,192.0.2.37,carla.melo,WS-CARLA,GET /painel 200
+2026-12-30T06:48:13Z,dns,dns_query,192.0.2.54,diego.rocha,WS-DIEGO,intranet.exemplo.invalid
+2026-12-30T06:48:42Z,http,http_request,192.0.2.15,ana.costa,WS-ANA,GET /painel 200
+2026-12-30T06:49:33Z,auth,logon_success,192.0.2.26,carla.melo,WS-CARLA,4624 logon ok
+2026-12-30T06:51:15Z,auth,logon_success,192.0.2.48,elisa.prado,WS-ELISA,4624 logon ok
+2026-12-30T06:51:39Z,auth,logon_success,192.0.2.31,diego.rocha,WS-DIEGO,4624 logon ok
+2026-12-30T06:52:36Z,dns,dns_query,192.0.2.25,diego.rocha,WS-DIEGO,intranet.exemplo.invalid
+2026-12-30T06:53:18Z,dns,dns_query,192.0.2.40,diego.rocha,WS-DIEGO,intranet.exemplo.invalid
+2026-12-30T06:54:43Z,http,http_request,192.0.2.35,diego.rocha,WS-DIEGO,GET /painel 200
+2026-12-30T06:59:27Z,dns,dns_query,192.0.2.35,elisa.prado,WS-ELISA,intranet.exemplo.invalid
+2026-12-30T07:01:42Z,auth,logon_success,192.0.2.37,bruno.lima,WS-BRUNO,4624 logon ok
+2026-12-30T07:03:17Z,auth,logon_success,192.0.2.25,carla.melo,WS-CARLA,4624 logon ok
+2026-12-30T07:04:30Z,auth,logon_success,192.0.2.12,carla.melo,WS-CARLA,4624 logon ok
+2026-12-30T07:04:47Z,dns,dns_query,192.0.2.28,elisa.prado,WS-ELISA,intranet.exemplo.invalid
+2026-12-30T07:05:44Z,auth,logon_success,192.0.2.45,carla.melo,WS-CARLA,4624 logon ok
+2026-12-30T07:12:47Z,auth,logon_success,192.0.2.58,ana.costa,WS-ANA,4624 logon ok
+2026-12-30T07:13:51Z,http,http_request,192.0.2.10,elisa.prado,WS-ELISA,GET /painel 200
+2026-12-30T07:13:52Z,http,http_request,192.0.2.37,elisa.prado,WS-ELISA,GET /painel 200
+2026-12-30T07:17:05Z,http,http_request,192.0.2.52,diego.rocha,WS-DIEGO,GET /painel 200
+2026-12-30T07:18:34Z,http,http_request,192.0.2.35,ana.costa,WS-ANA,GET /painel 200
+2026-12-30T07:18:36Z,http,http_request,192.0.2.14,ana.costa,WS-ANA,GET /painel 200
+2026-12-30T07:20:13Z,auth,logon_success,192.0.2.52,carla.melo,WS-CARLA,4624 logon ok
+2026-12-30T07:20:28Z,dns,dns_query,192.0.2.23,ana.costa,WS-ANA,intranet.exemplo.invalid
+2026-12-30T07:24:54Z,dns,dns_query,192.0.2.42,carla.melo,WS-CARLA,intranet.exemplo.invalid
+2026-12-30T07:27:07Z,dns,dns_query,192.0.2.57,ana.costa,WS-ANA,intranet.exemplo.invalid
+2026-12-30T07:27:32Z,auth,logon_success,192.0.2.22,elisa.prado,WS-ELISA,4624 logon ok
+2026-12-30T07:30:06Z,http,http_request,192.0.2.35,ana.costa,WS-ANA,GET /painel 200
+2026-12-30T07:32:04Z,auth,logon_success,192.0.2.58,ana.costa,WS-ANA,4624 logon ok
+2026-12-30T07:32:23Z,dns,dns_query,192.0.2.43,diego.rocha,WS-DIEGO,intranet.exemplo.invalid
+2026-12-30T07:33:28Z,http,http_request,192.0.2.21,carla.melo,WS-CARLA,GET /painel 200
+2026-12-30T07:33:34Z,auth,logon_success,192.0.2.15,ana.costa,WS-ANA,4624 logon ok
+2026-12-30T07:37:12Z,dns,dns_query,192.0.2.31,diego.rocha,WS-DIEGO,intranet.exemplo.invalid
+2026-12-30T07:37:27Z,dns,dns_query,192.0.2.37,carla.melo,WS-CARLA,intranet.exemplo.invalid
+2026-12-30T07:39:40Z,auth,logon_success,192.0.2.31,elisa.prado,WS-ELISA,4624 logon ok
+2026-12-30T07:39:54Z,dns,dns_query,192.0.2.56,ana.costa,WS-ANA,intranet.exemplo.invalid
+2026-12-30T07:42:45Z,dns,dns_query,192.0.2.25,carla.melo,WS-CARLA,intranet.exemplo.invalid
+2026-12-30T07:43:17Z,http,http_request,192.0.2.48,ana.costa,WS-ANA,GET /painel 200
+2026-12-30T07:46:47Z,http,http_request,192.0.2.15,elisa.prado,WS-ELISA,GET /painel 200
+2026-12-30T07:53:12Z,http,http_request,192.0.2.35,carla.melo,WS-CARLA,GET /painel 200
+2026-12-30T07:53:30Z,auth,logon_success,192.0.2.38,diego.rocha,WS-DIEGO,4624 logon ok
+2026-12-30T07:53:57Z,auth,logon_success,192.0.2.44,bruno.lima,WS-BRUNO,4624 logon ok
+2026-12-30T07:55:31Z,dns,dns_query,192.0.2.52,carla.melo,WS-CARLA,intranet.exemplo.invalid
+2026-12-30T07:56:18Z,auth,logon_success,192.0.2.18,elisa.prado,WS-ELISA,4624 logon ok
+2026-12-30T07:56:24Z,auth,logon_success,192.0.2.35,diego.rocha,WS-DIEGO,4624 logon ok
+2026-12-30T07:57:27Z,auth,logon_success,192.0.2.27,carla.melo,WS-CARLA,4624 logon ok
+2026-12-30T08:08:16Z,auth,logon_success,192.0.2.58,elisa.prado,WS-ELISA,4624 logon ok
+2026-12-30T08:09:12Z,http,http_request,192.0.2.17,carla.melo,WS-CARLA,GET /painel 200
+2026-12-30T08:14:31Z,http,http_request,192.0.2.58,ana.costa,WS-ANA,GET /painel 200
+2026-12-30T08:15:33Z,http,http_request,192.0.2.49,carla.melo,WS-CARLA,GET /painel 200
+2026-12-30T08:18:30Z,http,http_request,192.0.2.56,carla.melo,WS-CARLA,GET /painel 200
+2026-12-30T08:21:35Z,http,http_request,192.0.2.26,elisa.prado,WS-ELISA,GET /painel 200
+2026-12-30T08:22:45Z,auth,logon_success,192.0.2.59,ana.costa,WS-ANA,4624 logon ok
+2026-12-30T08:22:47Z,auth,logon_success,192.0.2.48,elisa.prado,WS-ELISA,4624 logon ok
+2026-12-30T08:23:09Z,auth,logon_success,192.0.2.20,bruno.lima,WS-BRUNO,4624 logon ok
+2026-12-30T08:23:34Z,auth,logon_success,192.0.2.32,ana.costa,WS-ANA,4624 logon ok
+2026-12-30T08:24:59Z,dns,dns_query,192.0.2.10,ana.costa,WS-ANA,intranet.exemplo.invalid
+2026-12-30T08:26:03Z,http,http_request,192.0.2.19,ana.costa,WS-ANA,GET /painel 200
+2026-12-30T08:29:33Z,auth,logon_success,192.0.2.28,elisa.prado,WS-ELISA,4624 logon ok
+2026-12-30T08:30:48Z,http,http_request,192.0.2.40,bruno.lima,WS-BRUNO,GET /painel 200
+2026-12-30T08:31:36Z,auth,logon_success,192.0.2.40,diego.rocha,WS-DIEGO,4624 logon ok
+2026-12-30T08:31:43Z,auth,logon_success,192.0.2.46,carla.melo,WS-CARLA,4624 logon ok
+2026-12-30T08:32:08Z,dns,dns_query,192.0.2.52,bruno.lima,WS-BRUNO,intranet.exemplo.invalid
+2026-12-30T08:32:23Z,http,http_request,192.0.2.48,bruno.lima,WS-BRUNO,GET /painel 200
+2026-12-30T08:32:49Z,http,http_request,192.0.2.41,elisa.prado,WS-ELISA,GET /painel 200
+2026-12-30T08:33:41Z,dns,dns_query,192.0.2.17,carla.melo,WS-CARLA,intranet.exemplo.invalid
+2026-12-30T08:35:25Z,http,http_request,192.0.2.10,elisa.prado,WS-ELISA,GET /painel 200
+2026-12-30T08:36:30Z,http,http_request,192.0.2.37,diego.rocha,WS-DIEGO,GET /painel 200
+2026-12-30T08:38:27Z,http,http_request,192.0.2.21,bruno.lima,WS-BRUNO,GET /painel 200
+2026-12-30T08:40:59Z,http,http_request,192.0.2.52,diego.rocha,WS-DIEGO,GET /painel 200
+2026-12-30T08:44:39Z,http,http_request,192.0.2.59,bruno.lima,WS-BRUNO,GET /painel 200
+2026-12-30T08:48:25Z,auth,logon_success,192.0.2.39,bruno.lima,WS-BRUNO,4624 logon ok
+2026-12-30T08:52:07Z,auth,logon_success,192.0.2.60,elisa.prado,WS-ELISA,4624 logon ok
+2026-12-30T08:52:20Z,auth,logon_success,192.0.2.27,diego.rocha,WS-DIEGO,4624 logon ok
+2026-12-30T08:52:34Z,dns,dns_query,192.0.2.33,bruno.lima,WS-BRUNO,intranet.exemplo.invalid
+2026-12-30T08:53:26Z,auth,logon_success,192.0.2.16,bruno.lima,WS-BRUNO,4624 logon ok
+2026-12-30T08:55:15Z,http,http_request,192.0.2.20,carla.melo,WS-CARLA,GET /painel 200
+2026-12-30T08:55:36Z,auth,logon_success,192.0.2.15,carla.melo,WS-CARLA,4624 logon ok
+2026-12-30T08:56:48Z,dns,dns_query,192.0.2.12,elisa.prado,WS-ELISA,intranet.exemplo.invalid
+2026-12-30T08:58:35Z,auth,logon_success,192.0.2.52,carla.melo,WS-CARLA,4624 logon ok
+2026-12-30T08:59:48Z,dns,dns_query,192.0.2.53,bruno.lima,WS-BRUNO,intranet.exemplo.invalid
+2026-12-30T09:00:50Z,auth,logon_success,192.0.2.24,bruno.lima,WS-BRUNO,4624 logon ok

@@ -1,0 +1,54 @@
+{
+  "caso": "Brute force contra SRV-ARQUIVOS (logs sintéticos)",
+  "veredito": "positivo verdadeiro, severidade alta: brute force terminou em logon válido e mudança de grupo",
+  "mitre": [
+    "T1110 Brute Force",
+    "T1078 Valid Accounts",
+    "T1098 Account Manipulation"
+  ],
+  "timeline": [
+    {
+      "hora_utc": "02:30:00",
+      "fonte": "auth",
+      "evento": "brute_force_inicio",
+      "conta": "6 contas",
+      "host": "SRV-ARQUIVOS",
+      "detalhe": "42 falhas 4625 em 9 min"
+    },
+    {
+      "hora_utc": "02:41:00",
+      "fonte": "auth",
+      "evento": "logon_success",
+      "conta": "svc_backup",
+      "host": "SRV-ARQUIVOS",
+      "detalhe": "4624 logon ok tipo 3"
+    },
+    {
+      "hora_utc": "02:44:00",
+      "fonte": "auth",
+      "evento": "group_change",
+      "conta": "svc_backup",
+      "host": "SRV-ARQUIVOS",
+      "detalhe": "4732 usuário adicionado a grupo"
+    }
+  ],
+  "iocs": [
+    "conta:ana.costa",
+    "conta:bruno.lima",
+    "conta:carla.melo",
+    "conta:diego.rocha",
+    "conta:elisa.prado",
+    "conta:svc_backup",
+    "dominio:login-banco.exemplo.invalid",
+    "ip:198.51.100.23",
+    "ip:198.51.100.77",
+    "ip:203.0.113.45"
+  ],
+  "acoes_recomendadas": [
+    "Bloquear o IP de origem no firewall de borda",
+    "Desabilitar svc_backup e trocar a senha (conta de serviço comprometida)",
+    "Reverter a mudança de grupo e auditar o que a conta acessou",
+    "Ativar MFA e bloqueio após N falhas no logon de rede",
+    "Caçar o mesmo IP e as contas alvo nos logs dos últimos 30 dias"
+  ]
+}

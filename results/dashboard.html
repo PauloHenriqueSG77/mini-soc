@@ -1,0 +1,15 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8">
+<title>Mini SOC — dashboard</title>
+<style>body{font-family:system-ui;background:#17131F;color:#E7E2F2;margin:2rem}
+table{border-collapse:collapse;width:100%}td,th{border:1px solid #3A2E4D;padding:.5rem;text-align:left}
+.aviso{background:#3A2E4D;padding:1rem;border-radius:8px}</style></head><body>
+<h1>Mini SOC — dashboard</h1>
+<p class="aviso">Logs 100% sintéticos (seed 42): IPs de documentação, domínios .invalid,
+usuários fictícios. Nenhuma rede real foi monitorada.</p>
+<p>337 eventos analisados · 3 alertas</p>
+<h2>Alertas</h2><table><tr><th>Severidade</th><th>Regra</th><th>MITRE</th><th>Origem</th>
+<th>Evidências</th><th>Resumo</th></tr><tr><td>alta</td><td>Brute force de logon</td><td>T1110 Brute Force</td><td>203.0.113.45</td><td>42</td><td>42 falhas de logon em 15 min contra 6 contas; depois houve logon válido do mesmo IP</td></tr><tr><td>alta</td><td>Clique em phishing com autenticação falhando</td><td>T1566 Phishing</td><td>198.51.100.77</td><td>2</td><td>ana.costa clicou em link de e-mail com SPF/DKIM/DMARC falhando</td></tr><tr><td>média</td><td>Varredura de portas</td><td>T1046 Network Service Discovery</td><td>198.51.100.23</td><td>48</td><td>24 portas distintas sondadas em 10 min, todas negadas no firewall</td></tr></table>
+<h2>Investigação</h2><p><strong>Veredito:</strong> positivo verdadeiro, severidade alta: brute force terminou em logon válido e mudança de grupo</p>
+<table><tr><th>Hora UTC</th><th>Evento</th><th>Conta</th><th>Detalhe</th></tr><tr><td>02:30:00</td><td>brute_force_inicio</td><td>6 contas</td><td>42 falhas 4625 em 9 min</td></tr><tr><td>02:41:00</td><td>logon_success</td><td>svc_backup</td><td>4624 logon ok tipo 3</td></tr><tr><td>02:44:00</td><td>group_change</td><td>svc_backup</td><td>4732 usuário adicionado a grupo</td></tr></table>
+<h3>Ações recomendadas</h3><ul><li>Bloquear o IP de origem no firewall de borda</li><li>Desabilitar svc_backup e trocar a senha (conta de serviço comprometida)</li><li>Reverter a mudança de grupo e auditar o que a conta acessou</li><li>Ativar MFA e bloqueio após N falhas no logon de rede</li><li>Caçar o mesmo IP e as contas alvo nos logs dos últimos 30 dias</li></ul>
+<p style="color:#5E5575">oguro</p></body></html>
